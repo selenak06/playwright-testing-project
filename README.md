@@ -1,2 +1,2 @@
-# playwright-testing-project
-a mini project
+# Student-Registration-System
+Student Registration System using HTML CSS JavaScript
